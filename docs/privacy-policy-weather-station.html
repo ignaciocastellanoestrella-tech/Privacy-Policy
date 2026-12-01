@@ -171,7 +171,7 @@
   </header>
 
   <main>
-    <span class="small">Last update: 2026-11-27</span>
+    <span class="small">Last update: 2026-12-01</span>
     <div class="card">
       <strong>Important:</strong> WXStation Connect does not collect personal data. It requires a Weather Underground
       API key provided by the user to function — without it, no data can be retrieved. The key is stored only on the
@@ -200,6 +200,11 @@
       <a href="#hu-HU">Magyar</a>
       <a href="#ro-RO">Română</a>
       <a href="#sr-RS">Srpski</a>
+      <a href="#sl-SI">Slovenščina</a>
+      <a href="#el-GR">Ελληνικά</a>
+      <a href="#fi-FI">Suomi</a>
+      <a href="#sk-SK">Slovenčina</a>
+      <a href="#hr-HR">Hrvatski</a>
     </nav>
 
     <!-- ═══════════════════ ESPAÑOL ═══════════════════ -->
@@ -1127,6 +1132,156 @@
     <p>Цялата комуникация между приложението и услугата Weather Underground се шифрова чрез HTTPS/TLS. API ключът и настройките на станциите се съхраняват сигурно на устройството.</p>
     <div class="support-block">
       <p>Нуждаете се от допълнителна помощ за WXStation Connect? Пишете ни на <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
+    </div>
+
+    <!-- ═══════════════════ SLOVENŠČINA ═══════════════════ -->
+    <h2 id="sl-SI">Politika zasebnosti (sl-SI)</h2>
+    <h3>1. Uvod</h3>
+    <p>WXStation Connect omogoča ogled podatkov vremenskih postaj, objavljenih v storitvi Weather Underground. Ta aplikacija ne zbira osebnih podatkov uporabnika.</p>
+    <h3>2. Osebni podatki</h3>
+    <ul>
+      <li>Registracija ali uporabniški račun nista potrebna.</li>
+      <li>Ne zahteva imena, e-poštnega naslova, telefonske številke ali osebne lokacije uporabnika.</li>
+      <li>Osebni podatki se ne prodajajo in ne delijo.</li>
+    </ul>
+    <h3>3. Ključ API in postaje Weather Underground</h3>
+    <p>WXStation Connect za svoje delovanje potrebuje ključ API storitve Weather Underground, ki ga vnese uporabnik sam. Brez njega aplikacija ne more pridobiti vremenskih podatkov in ne bo prikazala nobenih informacij. Ključ API se uporablja lokalno v napravi za delovanje aplikacije in pripomočkov (widgetov) ter razvijalcu ni nikoli dostopen. Ob vsaki zahtevi za vremenske podatke se ključ API pošlje na strežnike Weather Underground šifriran prek protokola HTTPS/TLS.</p>
+    <h3>4. Lokalno shranjevanje</h3>
+    <p>Aplikacija lokalno shranjuje nastavitve (postaje, merske enote, jezik). Razvijalec nima lastnega strežnika, ki bi zbiral podatke o uporabnikih.</p>
+    <h3>5. Tretje osebe</h3>
+    <p>Vremenske podatke zagotavlja družba The Weather Company, LLC (Weather Underground), zanjo pa veljajo njeni lastni pogoji uporabe in pravilniki o zasebnosti. Podatki, prejeti prek API-ja, se ne shranjujejo na nobenem strežniku ter se ne prodajajo ali distribuirajo v kakršni koli obliki. WXStation Connect je neodvisna aplikacija in ni povezana z družbama Weather Underground ali The Weather Company, LLC, prav tako je ti dve družbi ne podpirata in ne sponzorirata.</p>
+    <p>Razpoložljivost vremenskih podatkov je odvisna od storitve API Weather Underground, ki jo upravlja tretja oseba zunaj nadzora razvijalca. Razvijalec ne prevzema nobene odgovornosti za kakršne koli prekinitve, spremembe ali prenehanje delovanja te storitve.</p>
+    <p>Izbirne urne (~60 h) in do 10-dnevne vremenske napovedi se pridobivajo prek API-ja Locationforecast 2.0, ki ga upravlja MET Norway (Norveški meteorološki inštitut, <a href="https://www.met.no/en">met.no</a>, pod licenco <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Komunikacija je šifrirana prek HTTPS/TLS. Posredujejo se le javne geografske koordinate vremenske postaje (zaokrožene na 4 decimalna mesta) in njena satelitska nadmorska višina skupaj s standardno glavo <code>User-Agent</code> za identifikacijo aplikacije, ki jo zahtevajo pogoji uporabe MET Norway; osebni podatki, lokacija GPS naprave ali ključi API Weather Underground se ne pošiljajo. Odgovori se lokalno shranijo v predpomnilnik naprave. WXStation Connect je neodvisna aplikacija in ni povezana z MET Norway.</p>
+    <p>Za postaje v Združenih državah Amerike in na ozemljih ZDA se izbirne 72-urne urne napovedi, napovedi za do 7 dni in uradna aktivna vremenska opozorila pridobivajo prek javnega API-ja NOAA / National Weather Service (<a href="https://www.weather.gov">weather.gov</a>, <code>api.weather.gov</code>). Komunikacija je šifrirana prek HTTPS/TLS. Posredujejo se le javne geografske koordinate vremenske postaje (zaokrožene na 4 decimalna mesta) skupaj s standardno glavo <code>User-Agent</code> za identifikacijo aplikacije, ki jo zahtevajo pogoji API-ja NOAA / NWS; osebni podatki, lokacija GPS naprave ali ključi API Weather Underground se ne pošiljajo. Stanje pokritosti in odgovori se lokalno predpomnijo v napravi. Ob odprtju zunanje povezave opozorila na <code>weather.gov</code> se javne koordinate postaje in parametri območja opozorila prenesejo v naslovu URL brskalnika. WXStation Connect je neodvisna aplikacija in ni povezana z NOAA ali National Weather Service.</p>
+    <p>Zaznavanje stanja neba, podatki o kakovosti zraka, satelitska nadmorska višina za kalibracijo napovedi ter iskanje mest na zemljevidu za odkrivanje postaj uporabljajo odprtokodno vremensko storitev Open-Meteo API (<a href="https://open-meteo.com">open-meteo.com</a>). Pošljejo se le javne geografske koordinate postaje ali ime iskanega kraja; osebni podatki ali lokacija naprave se ne pošiljajo.</p>
+    <p>Pri uporabi interaktivnega zemljevida za iskanje bližnjih postaj se ploščice zemljevida nalagajo neposredno s strežnikov OpenStreetMap (<a href="https://www.openstreetmap.org/copyright">openstreetmap.org</a>). Aplikacija ne zahteva dovoljenj za lokacijo GPS in ne pošilja fizične lokacije naprave.</p>
+    <p>Podatki o prihajajočih sončnih in luninih mrkih se pridobivajo prek API-ja OPALE, ki ga upravlja IMCCE – Pariški observatorij (<a href="https://opale.imcce.fr">opale.imcce.fr</a>). Komunikacija je šifrirana prek HTTPS/TLS. Za sončne mrke se posredujejo le javne koordinate postaje; pri poizvedbah za lunine mrke se koordinate ne pošiljajo. Odgovori se lokalno shranijo v predpomnilnik naprave. Osebni podatki ali ključi API se ne pošiljajo. WXStation Connect ni povezan z IMCCE ali Pariškim observatorijem.</p>
+    <p>V aplikacijo je vključena povezava do vremenskega radarja Ventusky (<a href="https://www.ventusky.com">ventusky.com</a>). Ko jo odprete, se javne geografske koordinate postaje pošljejo kot parametri URL v brskalniku naprave, Ventusky pa jih obdeluje v skladu s svojo politiko zasebnosti.</p>
+    <p>Storitev Firebase Analytics (Google) se uporablja za zbiranje anonimnih statistik uporabe in beleženje nakupov v aplikaciji za namene pripisovanja oglaševanja. Te podatke Google obdeluje v skladu s svojo Politiko zasebnosti (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+    <h3>6. Varnost podatkov</h3>
+    <p>Vsa komunikacija med aplikacijo in storitvijo Weather Underground je šifrirana s protokolom HTTPS/TLS. Ključ API in nastavitve postaj so varno shranjeni v napravi.</p>
+    <div class="support-block">
+      <p>Potrebujete dodatno pomoč za WXStation Connect? Pišite nam na <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
+    </div>
+
+    <!-- ═══════════════════ ΕΛΛΗΝΙΚΑ ═══════════════════ -->
+    <h2 id="el-GR">Πολιτική απορρήτου (el-GR)</h2>
+    <h3>1. Εισαγωγή</h3>
+    <p>Το WXStation Connect σάς επιτρέπει να προβάλλετε δεδομένα από μετεωρολογικούς σταθμούς που δημοσιεύονται στο Weather Underground. Αυτή η εφαρμογή δεν συλλέγει προσωπικά δεδομένα του χρήστη.</p>
+    <h3>2. Προσωπικά δεδομένα</h3>
+    <ul>
+      <li>Δεν απαιτείται εγγραφή ή δημιουργία λογαριασμού.</li>
+      <li>Δεν ζητούνται όνομα, email, τηλέφωνο ή προσωπική τοποθεσία του χρήστη.</li>
+      <li>Δεν πωλούνται ούτε κοινοποιούνται προσωπικά δεδομένα.</li>
+    </ul>
+    <h3>3. Κλειδί API και σταθμοί Weather Underground</h3>
+    <p>Το WXStation Connect απαιτεί ένα κλειδί API του Weather Underground που παρέχεται από τον ίδιο τον χρήστη για να λειτουργήσει. Χωρίς αυτό, η εφαρμογή δεν μπορεί να ανακτήσει μετεωρολογικά δεδομένα και δεν θα εμφανίσει καμία πληροφορία. Το κλειδί API χρησιμοποιείται τοπικά στη συσκευή για τη λειτουργία της εφαρμογής και των widget και δεν είναι ποτέ προσβάσιμο από τον προγραμματιστή. Σε κάθε αίτημα μετεωρολογικών δεδομένων, το κλειδί API αποστέλλεται στους διακομιστές του Weather Underground κρυπτογραφημένο μέσω HTTPS/TLS.</p>
+    <h3>4. Τοπική αποθήκευση</h3>
+    <p>Η εφαρμογή αποθηκεύει τοπικά ρυθμίσεις (σταθμούς, μονάδες μέτρησης, γλώσσα). Δεν υπάρχει ιδιόκτητος διακομιστής του προγραμματιστή που να συλλέγει πληροφορίες χρηστών.</p>
+    <h3>5. Τρίτα μέρη</h3>
+    <p>Τα μετεωρολογικά δεδομένα παρέχονται από την The Weather Company, LLC (Weather Underground) και υπόκεινται στους δικούς της όρους και πολιτικές απορρήτου. Τα δεδομένα που λαμβάνονται από το API δεν αποθηκεύονται σε κανέναν διακομιστή, δεν πωλούνται και δεν αναδιανέμονται με οποιαδήποτε μορφή. Το WXStation Connect είναι μια ανεξάρτητη εφαρμογή και δεν συνδέεται με, δεν υποστηρίζεται ούτε χορηγείται από το Weather Underground ή την The Weather Company, LLC.</p>
+    <p>Η διαθεσιμότητα των μετεωρολογικών δεδομένων εξαρτάται από την υπηρεσία API του Weather Underground, την οποία διαχειρίζεται τρίτος εκτός του ελέγχου του προγραμματιστή. Ο προγραμματιστής δεν φέρει ευθύνη για οποιαδήποτε διακοπή, τροποποίηση ή παύση λειτουργίας της υπηρεσίας αυτής.</p>
+    <p>Οι προαιρετικές ωριαίες (~60 ω) και έως 10 ημερών προγνώσεις καιρού λαμβάνονται μέσω του Locationforecast 2.0 API που διαχειρίζεται το MET Norway (Νορβηγικό Μετεωρολογικό Ινστιτούτο, <a href="https://www.met.no/en">met.no</a>, υπό άδεια <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Η επικοινωνία κρυπτογραφείται μέσω HTTPS/TLS. Αποστέλλονται μόνο οι δημόσιες γεωγραφικές συντεταγμένες του σταθμού (στρογγυλοποιημένες σε 4 δεκαδικά ψηφία) και το δορυφορικό του υψόμετρο, μαζί με μια τυπική κεφαλίδα <code>User-Agent</code> αναγνώρισης της εφαρμογής που απαιτείται από τους όρους χρήσης του MET Norway· δεν αποστέλλονται προσωπικά δεδομένα, τοποθεσία GPS της συσκευής ή κλειδιά API του Weather Underground. Οι απαντήσεις αποθηκεύονται προσωρινά τοπικά στη συσκευή. Το WXStation Connect είναι μια ανεξάρτητη εφαρμογή και δεν συνδέεται με το MET Norway.</p>
+    <p>Για σταθμούς που βρίσκονται στις Ηνωμένες Πολιτείες και σε αμερικανικά εδάφη, οι προαιρετικές ωριαίες προγνώσεις 72 ωρών, οι προγνώσεις έως 7 ημερών και οι επίσημες ενεργές μετεωρολογικές προειδοποιήσεις λαμβάνονται μέσω του δημόσιου API της NOAA / National Weather Service (<a href="https://www.weather.gov">weather.gov</a>, <code>api.weather.gov</code>). Η επικοινωνία κρυπτογραφείται μέσω HTTPS/TLS. Αποστέλλονται μόνο οι δημόσιες γεωγραφικές συντεταγμένες του σταθμού (στρογγυλοποιημένες σε 4 δεκαδικά ψηφία) μαζί με μια τυπική κεφαλίδα <code>User-Agent</code> που απαιτείται από τους όρους του API της NOAA / NWS· δεν αποστέλλονται προσωπικά δεδομένα, τοποθεσία GPS της συσκευής ή κλειδιά API του Weather Underground. Η κατάσταση κάλυψης και οι απαντήσεις αποθηκεύονται τοπικά στη συσκευή. Κατά το άνοιγμα του εξωτερικού συνδέσμου μιας προειδοποίησης στο <code>weather.gov</code>, οι δημόσιες συντεταγμένες του σταθμού και οι παράμετροι ζώνης προειδοποίησης μεταφέρονται στη διεύθυνση URL του προγράμματος περιήγησης. Το WXStation Connect είναι μια ανεξάρτητη εφαρμογή και δεν συνδέεται με τη NOAA ή τη National Weather Service.</p>
+    <p>Ο εντοπισμός της κατάστασης του ουρανού, τα δεδομένα ποιότητας αέρα, το δορυφορικό υψόμετρο για τη βαθμονόμηση της πρόγνωσης και η αναζήτηση πόλεων στον χάρτη σταθμών παρέχονται μέσω του Open-Meteo API (<a href="https://open-meteo.com">open-meteo.com</a>), μιας ανοιχτού κώδικα μετεωρολογικής υπηρεσίας. Αποστέλλονται μόνο οι δημόσιες γεωγραφικές συντεταγμένες του σταθμού ή το όνομα της αναζητούμενης περιοχής· δεν αποστέλλονται προσωπικά δεδομένα ή η τοποθεσία της συσκευής.</p>
+    <p>Κατά τη χρήση του διαδραστικού χάρτη για την εύρεση κοντινών σταθμών, τα πλακίδια του χάρτη φορτώνονται απευθείας από τους διακομιστές του OpenStreetMap (<a href="https://www.openstreetmap.org/copyright">openstreetmap.org</a>). Η εφαρμογή δεν ζητά άδειες GPS και δεν αποστέλλει τη φυσική τοποθεσία της συσκευής.</p>
+    <p>Τα δεδομένα για τις επερχόμενες εκλείψεις Ηλίου και Σελήνης λαμβάνονται μέσω του OPALE API που διαχειρίζεται το IMCCE – Αστεροσκοπείο του Παρισιού (<a href="https://opale.imcce.fr">opale.imcce.fr</a>). Η επικοινωνία κρυπτογραφείται μέσω HTTPS/TLS. Για ηλιακές εκλείψεις αποστέλλονται μόνο οι δημόσιες γεωγραφικές συντεταγμένες του σταθμού· για σεληνιακές εκλείψεις δεν αποστέλλονται συντεταγμένες. Οι απαντήσεις αποθηκεύονται τοπικά στη συσκευή. Δεν αποστέλλονται προσωπικά δεδομένα ή κλειδιά API. Το WXStation Connect δεν συνδέεται με το IMCCE ή το Αστεροσκοπείο του Παρισιού.</p>
+    <p>Στην εφαρμογή περιλαμβάνεται σύνδεσμος προς το μετεωρολογικό ραντάρ Ventusky (<a href="https://www.ventusky.com">ventusky.com</a>). Όταν ανοίγει, οι δημόσιες γεωγραφικές συντεταγμένες του σταθμού αποστέλλονται ως παράμετροι URL στο πρόγραμμα περιήγησης της συσκευής και υποβάλλονται σε επεξεργασία από το Ventusky σύμφωνα με τη δική του πολιτική απορρήτου.</p>
+    <p>Το Firebase Analytics (Google) χρησιμοποιείται για τη συλλογή ανώνυμων στατιστικών χρήσης και την καταγραφή συμβάντων αγορών εντός εφαρμογής για σκοπούς απόδοσης διαφήμισης. Αυτά τα δεδομένα υποβάλλονται σε επεξεργασία από την Google σύμφωνα με τη δική της Πολιτική Απορρήτου (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+    <h3>6. Ασφάλεια δεδομένων</h3>
+    <p>Όλη η επικοινωνία μεταξύ της εφαρμογής και της υπηρεσίας Weather Underground κρυπτογραφείται μέσω HTTPS/TLS. Το κλειδί API και οι ρυθμίσεις των σταθμών αποθηκεύονται με ασφάλεια στη συσκευή.</p>
+    <div class="support-block">
+      <p>Χρειάζεστε επιπλέον βοήθεια με το WXStation Connect; Γράψτε μας στο <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
+    </div>
+
+    <!-- ═══════════════════ SUOMI ═══════════════════ -->
+    <h2 id="fi-FI">Tietosuojakäytäntö (fi-FI)</h2>
+    <h3>1. Johdanto</h3>
+    <p>WXStation Connect mahdollistaa Weather Undergroundissa julkaistujen sääasemien tietojen tarkastelun. Tämä sovellus ei kerää käyttäjän henkilötietoja.</p>
+    <h3>2. Henkilötiedot</h3>
+    <ul>
+      <li>Rekisteröitymistä tai käyttäjätiliä ei vaadita.</li>
+      <li>Nimeä, sähköpostiosoitetta, puhelinnumeroa tai henkilökohtaista sijaintia ei pyydetä.</li>
+      <li>Henkilötietoja ei myydä eikä jaeta.</li>
+    </ul>
+    <h3>3. API-avain ja Weather Underground -asemat</h3>
+    <p>WXStation Connect vaatii toimiakseen käyttäjän oman Weather Underground API-avaimen. Ilman sitä sovellus ei voi hakea säätietoja eikä näytä mitään tietoja. API-avainta käytetään paikallisesti laitteessa sovelluksen ja widgetien toimintaa varten, eikä se ole koskaan kehittäjän saatavilla. Jokaisen säätietopyynnön yhteydessä API-avain lähetetään Weather Undergroundin palvelimille HTTPS/TLS-salattuna.</p>
+    <h3>4. Paikallinen tallennus</h3>
+    <p>Sovellus tallentaa asetukset paikallisesti (asemat, yksiköt, kieli). Kehittäjällä ei ole omaa palvelinta, joka keräisi käyttäjätietoja.</p>
+    <h3>5. Kolmannet osapuolet</h3>
+    <p>Säätiedot tarjoaa The Weather Company, LLC (Weather Underground), ja niihin sovelletaan sen omia käyttöehtoja ja tietosuojakäytäntöjä. API:n kautta saatuja tietoja ei tallenneta millekään palvelimelle, eikä niitä myydä tai jaeta edelleen missään muodossa. WXStation Connect on itsenäinen sovellus, eikä se ole Weather Undergroundin tai The Weather Company, LLC:n kumppani, suosittelema tai sponsoroima.</p>
+    <p>Säätietojen saatavuus riippuu Weather Undergroundin API-palvelusta, jota ylläpitää kehittäjän vaikutusvallan ulkopuolinen kolmas osapuoli. Kehittäjä ei vastaa palvelun mahdollisista keskeytyksistä, muutoksista tai lakkauttamisesta.</p>
+    <p>Valinnaiset tunneittaiset (~60 h) ja enintään 10 vuorokauden sääennusteet haetaan MET Norwayn (Norjan ilmatieteen laitos, <a href="https://www.met.no/en">met.no</a>, lisenssillä <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) ylläpitämän Locationforecast 2.0 API:n kautta. Tiedonsiirto on salattu HTTPS/TLS:llä. Vain sääaseman julkiset maantieteelliset koordinaatit (pyöristettynä 4 desimaaliin) ja sen satelliittikorkeus lähetetään yhdessä MET Norwayn käyttöehtojen edellyttämän tavanomaisen sovelluksen tunnistavan <code>User-Agent</code>-otsikon kanssa; henkilötietoja, laitteen GPS-sijaintia tai Weather Underground API-avaimia ei lähetetä. Vastaukset tallennetaan paikallisesti laitteen välimuistiin. WXStation Connect on itsenäinen sovellus, eikä se ole sidoksissa MET Norwayhin.</p>
+    <p>Yhdysvalloissa ja Yhdysvaltain territorioissa sijaitsevien asemien valinnaiset 72 tunnin tuntiennusteet, enintään 7 vuorokauden ennusteet ja viralliset voimassa olevat säävaroitukset haetaan NOAA / National Weather Servicen julkisen API:n (<a href="https://www.weather.gov">weather.gov</a>, <code>api.weather.gov</code>) kautta. Tiedonsiirto on salattu HTTPS/TLS:llä. Vain sääaseman julkiset maantieteelliset koordinaatit (pyöristettynä 4 desimaaliin) lähetetään yhdessä NOAA / NWS API -ehtojen edellyttämän tavanomaisen <code>User-Agent</code>-otsikon kanssa; henkilötietoja, laitteen GPS-sijaintia tai Weather Underground API-avaimia ei lähetetä. Kattavuustila ja vastaukset tallennetaan paikallisesti laitteen välimuistiin. Kun varoituksen ulkoinen linkki avataan osoitteessa <code>weather.gov</code>, aseman julkiset koordinaatit ja varoitusalueen parametrit välitetään selaimen URL-osoitteessa. WXStation Connect on itsenäinen sovellus, eikä se ole sidoksissa NOAA:han tai National Weather Serviceen.</p>
+    <p>Taivaan tilan tunnistus, ilmanlaatutiedot, ennusteen kalibrointiin käytettävä satelliittikorkeus sekä asemakartan kaupunkihaku toteutetaan avoimen lähdekoodin Open-Meteo API:n (<a href="https://open-meteo.com">open-meteo.com</a>) kautta. Vain sääaseman julkiset koordinaatit tai haetun paikkakunnan nimi lähetetään; henkilötietoja tai laitteen sijaintia ei lähetetä.</p>
+    <p>Käytettäessä interaktiivista karttaa lähellä olevien asemien löytämiseen karttaruudut ladataan suoraan OpenStreetMapin palvelimilta (<a href="https://www.openstreetmap.org/copyright">openstreetmap.org</a>). Sovellus ei pyydä GPS-sijaintilupia eikä lähetä laitteen fyysistä sijaintia.</p>
+    <p>Tulevien auringon- ja kuunpimennysten tiedot haetaan IMCCE – Pariisin observatorion ylläpitämän OPALE API:n (<a href="https://opale.imcce.fr">opale.imcce.fr</a>) kautta. Tiedonsiirto on salattu HTTPS/TLS:llä. Auringonpimennysten osalta lähetetään vain sääaseman julkiset koordinaatit; kuunpimennyskyselyissä koordinaatteja ei lähetetä. Vastaukset tallennetaan paikallisesti laitteen välimuistiin. Henkilötietoja tai API-avaimia ei lähetetä. WXStation Connect ei ole sidoksissa IMCCE:hen tai Pariisin observatorioon.</p>
+    <p>Sovelluksessa on linkki Ventusky-säätutkapalveluun (<a href="https://www.ventusky.com">ventusky.com</a>). Linkkiä avattaessa sääaseman julkiset maantieteelliset koordinaatit välitetään URL-parametreinä laitteen selaimessa, ja Ventusky käsittelee niitä oman tietosuojakäytäntönsä mukaisesti.</p>
+    <p>Firebase Analyticsia (Google) käytetään anonyymien käyttötilastojen keräämiseen ja sovelluksen sisäisten ostotapahtumien kirjaamiseen mainonnan kohdentamista (attribuutiota) varten. Google käsittelee näitä tietoja oman tietosuojakäytäntönsä mukaisesti (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+    <h3>6. Tietoturva</h3>
+    <p>Kaikki sovelluksen ja Weather Underground -palvelun välinen tiedonsiirto on salattu HTTPS/TLS:llä. API-avain ja asemien asetukset tallennetaan turvallisesti laitteeseen.</p>
+    <div class="support-block">
+      <p>Tarvitsetko lisäapua WXStation Connectin kanssa? Lähetä meille sähköpostia osoitteeseen <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
+    </div>
+
+    <!-- ═══════════════════ SLOVENČINA ═══════════════════ -->
+    <h2 id="sk-SK">Zásady ochrany osobných údajov (sk-SK)</h2>
+    <h3>1. Úvod</h3>
+    <p>WXStation Connect umožňuje zobrazovať údaje z meteorologických staníc zverejnených na Weather Underground. Táto aplikácia nezhromažďuje osobné údaje používateľa.</p>
+    <h3>2. Osobné údaje</h3>
+    <ul>
+      <li>Nevyžaduje registráciu ani vytvorenie účtu.</li>
+      <li>Nežiada meno, e-mail, telefón ani osobnú polohu používateľa.</li>
+      <li>Osobné údaje nepredáva ani nezdieľa.</li>
+    </ul>
+    <h3>3. API kľúč a stanice Weather Underground</h3>
+    <p>WXStation Connect vyžaduje na svoje fungovanie API kľúč Weather Underground poskytnutý samotným používateľom. Bez neho aplikácia nedokáže načítať meteorologické údaje a nezobrazí žiadne informácie. API kľúč sa používa lokálne v zariadení na fungovanie aplikácie a widgetov a vývojárovi nie je nikdy prístupný. Pri každej požiadavke na meteorologické údaje sa API kľúč prenáša na servery Weather Underground šifrovaný prostredníctvom HTTPS/TLS.</p>
+    <h3>4. Lokálne ukladanie</h3>
+    <p>Aplikácia lokálne ukladá nastavenia (stanice, jednotky, jazyk). Neexistuje žiadny vlastný server vývojára, ktorý by zhromažďoval informácie o používateľovi.</p>
+    <h3>5. Tretie strany</h3>
+    <p>Meteorologické údaje poskytuje spoločnosť The Weather Company, LLC (Weather Underground) a podliehajú jej vlastným podmienkam a zásadám ochrany súkromia. Údaje prijaté z API sa neukladajú na žiadnom serveri, nepredávajú sa ani sa ďalej nerozširujú v žiadnej forme. WXStation Connect je nezávislá aplikácia a nie je prepojená so spoločnosťami Weather Underground ani The Weather Company, LLC, nie je nimi podporovaná ani sponzorovaná.</p>
+    <p>Dostupnosť meteorologických údajov závisí od služby API Weather Underground, ktorú prevádzkuje tretia strana mimo kontroly vývojára. Vývojár nenesie zodpovednosť za akékoľvek prerušenie, zmenu alebo ukončenie tejto služby.</p>
+    <p>Voliteľné hodinové (~60 h) a až 10-dňové predpovede počasia sa získavajú prostredníctvom Locationforecast 2.0 API prevádzkovaného službou MET Norway (Nórsky meteorologický inštitút, <a href="https://www.met.no/en">met.no</a>, pod licenciou <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Komunikácia je šifrovaná cez HTTPS/TLS. Odosielajú sa iba verejné geografické súradnice stanice (zaokrúhlené na 4 desatinné miesta) a jej satelitná nadmorská výška spolu so štandardnou hlavičkou <code>User-Agent</code> na identifikáciu aplikácie vyžadovanou podmienkami používania MET Norway; osobné údaje, GPS poloha zariadenia ani API kľúče Weather Underground sa neodosielajú. Odpovede sa ukladajú do lokálnej vyrovnávacej pamäte zariadenia. WXStation Connect je nezávislá aplikácia a nie je prepojená s MET Norway.</p>
+    <p>Pre stanice nachádzajúce sa v Spojených štátoch amerických a na územiach USA sa voliteľné 72-hodinové hodinové predpovede, predpovede až na 7 dní a oficiálne aktívne meteorologické výstrahy získavajú prostredníctvom verejného API NOAA / National Weather Service (<a href="https://www.weather.gov">weather.gov</a>, <code>api.weather.gov</code>). Komunikácia je šifrovaná cez HTTPS/TLS. Odosielajú sa iba verejné geografické súradnice stanice (zaokrúhlené na 4 desatinné miesta) spolu so štandardnou hlavičkou <code>User-Agent</code> vyžadovanou podmienkami API NOAA / NWS; osobné údaje, GPS poloha zariadenia ani API kľúče Weather Underground sa neodosielajú. Stav pokrytia a odpovede sa lokálne ukladajú do vyrovnávacej pamäte zariadenia. Pri otvorení externého odkazu výstrahy na <code>weather.gov</code> sa verejné súradnice stanice a parametre výstražnej zóny prenesú v URL adrese prehliadača. WXStation Connect je nezávislá aplikácia a nie je prepojená s NOAA ani National Weather Service.</p>
+    <p>Detekcia stavu oblohy, údaje o kvalite ovzdušia, satelitná nadmorská výška na kalibráciu predpovede a vyhľadávanie miest na mape staníc využívajú open-source meteorologickú službu Open-Meteo API (<a href="https://open-meteo.com">open-meteo.com</a>). Odosielajú sa iba verejné geografické súradnice stanice alebo názov hľadanej lokality; osobné údaje ani poloha zariadenia sa neodosielajú.</p>
+    <p>Pri používaní interaktívnej mapy na vyhľadávanie blízkych staníc sa mapové dlaždice načítavajú priamo zo serverov OpenStreetMap (<a href="https://www.openstreetmap.org/copyright">openstreetmap.org</a>). Aplikácia nevyžaduje povolenia na GPS polohu a neodosiela fyzickú polohu zariadenia.</p>
+    <p>Údaje o nadchádzajúcich zatmeniach Slnka a Mesiaca sa získavajú prostredníctvom OPALE API prevádzkovaného inštitútom IMCCE – Parížske observatórium (<a href="https://opale.imcce.fr">opale.imcce.fr</a>). Komunikácia je šifrovaná cez HTTPS/TLS. Pri zatmeniach Slnka sa prenášajú iba verejné geografické súradnice stanice; pri dopytoch na zatmenia Mesiaca sa súradnice neodosielajú. Odpovede sa lokálne ukladajú do vyrovnávacej pamäte zariadenia. Osobné údaje ani API kľúče sa neodosielajú. WXStation Connect nie je prepojený s IMCCE ani Parížskym observatóriom.</p>
+    <p>V aplikácii je zahrnutý odkaz na meteorologický radar Ventusky (<a href="https://www.ventusky.com">ventusky.com</a>). Po otvorení sa verejné geografické súradnice stanice odošlú ako URL parametre v prehliadači zariadenia a spoločnosť Ventusky ich spracuje podľa vlastných zásad ochrany osobných údajov.</p>
+    <p>Firebase Analytics (Google) sa používa na zhromažďovanie anonymných štatistík používania a zaznamenávanie nákupov v aplikácii na účely atribúcie reklamy. Tieto údaje spracováva spoločnosť Google podľa vlastných Zásad ochrany osobných údajov (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+    <h3>6. Bezpečnosť údajov</h3>
+    <p>Všetka komunikácia medzi aplikáciou a službou Weather Underground je šifrovaná pomocou HTTPS/TLS. API kľúč a nastavenia staníc sú bezpečne uložené v zariadení.</p>
+    <div class="support-block">
+      <p>Potrebujete ďalšiu pomoc s aplikáciou WXStation Connect? Napíšte nám na <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
+    </div>
+
+    <!-- ═══════════════════ HRVATSKI ═══════════════════ -->
+    <h2 id="hr-HR">Pravila privatnosti (hr-HR)</h2>
+    <h3>1. Uvod</h3>
+    <p>WXStation Connect omogućuje pregled podataka s meteoroloških postaja objavljenih na Weather Undergroundu. Ova aplikacija ne prikuplja osobne podatke korisnika.</p>
+    <h3>2. Osobni podaci</h3>
+    <ul>
+      <li>Registracija ili korisnički račun nisu potrebni.</li>
+      <li>Ne traže se ime, e-pošta, telefon niti osobna lokacija korisnika.</li>
+      <li>Osobni podaci se ne prodaju niti dijele.</li>
+    </ul>
+    <h3>3. API ključ i Weather Underground postaje</h3>
+    <p>WXStation Connect za rad zahtijeva Weather Underground API ključ koji unosi sam korisnik. Bez njega aplikacija ne može dohvatiti meteorološke podatke i neće prikazati nikakve informacije. API ključ koristi se lokalno na uređaju za rad aplikacije i widgeta te nikada nije dostupan programeru. Prilikom svakog zahtjeva za meteorološke podatke API ključ prenosi se poslužiteljima Weather Undergrounda šifriran putem HTTPS/TLS protokola.</p>
+    <h3>4. Lokalna pohrana</h3>
+    <p>Aplikacija lokalno pohranjuje postavke (postaje, mjerne jedinice, jezik). Ne postoji vlastiti poslužitelj programera koji prikuplja podatke o korisnicima.</p>
+    <h3>5. Treće strane</h3>
+    <p>Meteorološke podatke pruža The Weather Company, LLC (Weather Underground) i podliježu njezinim vlastitim uvjetima i pravilima privatnosti. Podaci primljeni putem API-ja ne pohranjuju se ni na jednom poslužitelju, ne prodaju se niti se redistribuiraju ni u kakvom obliku. WXStation Connect neovisna je aplikacija i nije povezana s društvima Weather Underground ili The Weather Company, LLC, niti je oni podržavaju ili sponzoriraju.</p>
+    <p>Dostupnost meteoroloških podataka ovisi o Weather Underground API servisu kojim upravlja treća strana izvan kontrole programera. Programer ne snosi odgovornost za bilo kakav prekid, izmjenu ili prestanak rada tog servisa.</p>
+    <p>Opcionalne satne (~60 h) i do 10-dnevne vremenske prognoze dohvaćaju se putem Locationforecast 2.0 API-ja kojim upravlja MET Norway (Norveški meteorološki institut, <a href="https://www.met.no/en">met.no</a>, pod licencom <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Komunikacija je šifrirana putem HTTPS/TLS-a. Prenose se samo javne geografske koordinate meteorološke postaje (zaokružene na 4 decimale) i njezina satelitska nadmorska visina, zajedno sa standardnim zaglavljem <code>User-Agent</code> za identifikaciju aplikacije koje zahtijevaju uvjeti korištenja MET Norwaya; osobni podaci, GPS lokacija uređaja ili Weather Underground API ključevi se ne šalju. Odgovori se lokalno predmemoriraju na uređaju. WXStation Connect neovisna je aplikacija i nije povezana s MET Norwayem.</p>
+    <p>Za postaje smještene u Sjedinjenim Američkim Državama i na teritorijima SAD-a, opcionalne 72-satne satne prognoze, prognoze do 7 dana i službena aktivna vremenska upozorenja dohvaćaju se putem javnog API-ja NOAA / National Weather Service (<a href="https://www.weather.gov">weather.gov</a>, <code>api.weather.gov</code>). Komunikacija je šifrirana putem HTTPS/TLS-a. Prenose se samo javne geografske koordinate meteorološke postaje (zaokružene na 4 decimale) zajedno sa standardnim zaglavljem <code>User-Agent</code> koje zahtijevaju uvjeti API-ja NOAA / NWS; osobni podaci, GPS lokacija uređaja ili Weather Underground API ključevi se ne šalju. Status pokrivenosti i odgovori lokalno se predmemoriraju na uređaju. Prilikom otvaranja vanjske poveznice upozorenja na <code>weather.gov</code>, javne koordinate postaje i parametri zone upozorenja prenose se u URL-u preglednika. WXStation Connect neovisna je aplikacija i nije povezana s NOAA-om ni s National Weather Serviceom.</p>
+    <p>Otkrivanje stanja neba, podaci o kvaliteti zraka, satelitska nadmorska visina za kalibraciju prognoze i pretraživanje gradova na karti za otkrivanje postaja koriste Open-Meteo API (<a href="https://open-meteo.com">open-meteo.com</a>), meteorološki servis otvorenog kôda. Šalju se samo javne geografske koordinate postaje ili naziv traženog mjesta; osobni podaci ni lokacija uređaja se ne šalju.</p>
+    <p>Pri korištenju interaktivne karte za otkrivanje obližnjih postaja, pločice karte učitavaju se izravno s poslužitelja OpenStreetMapa (<a href="https://www.openstreetmap.org/copyright">openstreetmap.org</a>). Aplikacija ne traži GPS dopuštenja i ne šalje fizičku lokaciju uređaja.</p>
+    <p>Podaci o nadolazećim pomrčinama Sunca i Mjeseca dohvaćaju se putem OPALE API-ja kojim upravlja IMCCE – Pariški opservatorij (<a href="https://opale.imcce.fr">opale.imcce.fr</a>). Komunikacija je šifrirana putem HTTPS/TLS-a. Za pomrčine Sunca prenose se samo javne geografske koordinate postaje; upiti za pomrčine Mjeseca ne šalju koordinate. Odgovori se lokalno predmemoriraju na uređaju. Osobni podaci ili API ključevi se ne šalju. WXStation Connect nije povezan s IMCCE-om ni s Pariškim opservatorijem.</p>
+    <p>U aplikaciju je uključena poveznica na meteorološki radar Ventusky (<a href="https://www.ventusky.com">ventusky.com</a>). Kada se otvori, javne geografske koordinate postaje šalju se kao URL parametri u pregledniku uređaja, a Ventusky ih obrađuje u skladu sa svojim pravilima privatnosti.</p>
+    <p>Firebase Analytics (Google) koristi se za prikupljanje anonimnih statistika korištenja i bilježenje kupnji unutar aplikacije u svrhu atribucije oglašavanja. Te podatke obrađuje Google u skladu sa svojim Pravilima privatnosti (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+    <h3>6. Sigurnost podataka</h3>
+    <p>Sva komunikacija između aplikacije i servisa Weather Underground šifrirana je pomoću HTTPS/TLS-a. API ključ i postavke postaja sigurno su pohranjeni na uređaju.</p>
+    <div class="support-block">
+      <p>Trebate li dodatnu pomoć za WXStation Connect? Pišite nam na <a href="mailto:castellanosoftware@outlook.com">castellanosoftware@outlook.com</a></p>
     </div>
   </main>
   <footer>

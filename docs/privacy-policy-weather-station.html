@@ -171,7 +171,7 @@
   </header>
 
   <main>
-    <span class="small">Last update: 2026-12-28</span>
+    <span class="small">Last update: 2026-12-30</span>
     <div class="card">
       <strong>Important:</strong> WXStation Connect does not collect personal data. It requires a user-provided Weather Underground
       API key or Ecowitt Cloud API v3 credentials (Application Key &amp; API Key) to function — without them, no station data can be retrieved. Credentials are encrypted on the user's device (Android Keystore AES-256-GCM / iOS Keychain + CryptoKit AES-GCM), never stored or backed up in plain text (with widget credentials excluded from cloud backups and Android hardware keys never leaving the device), and never accessible by the developer. All connections to external weather services (Weather Underground, Ecowitt Cloud API v3, MET Norway, NOAA / National Weather Service, Open-Meteo, OpenStreetMap, and OPALE) use HTTPS/TLS encryption. There is no developer-owned server storing user accounts or personal data (Open-Meteo requests pass solely through a stateless AWS CloudFront caching relay without logging or user data storage). The app displays no ads and performs no advertising attribution. Firebase Analytics (Google) collects only
@@ -219,7 +219,7 @@
     <p>Para obtener lecturas meteorológicas, WXStation Connect requiere credenciales proporcionadas por el propio usuario para <strong>al menos uno</strong> de los dos proveedores compatibles (puedes configurar uno o ambos). Sin al menos una estación configurada, la app no puede recuperar datos meteorológicos:</p>
     <ul>
       <li><strong>Weather Underground:</strong> requiere tu <strong>API Key</strong> y tu <strong>Station ID</strong>. En cada consulta se transmiten cifrados mediante HTTPS/TLS únicamente a los servidores de Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> requiere tu <strong>Application Key</strong> y tu <strong>API Key</strong> (más la dirección <code>MAC/IMEI</code> si añades la consola manualmente). Se transmiten cifradas mediante HTTPS/TLS únicamente a los servidores de Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> requiere tu <strong>Application Key</strong> y tu <strong>API Key</strong> (más la dirección <code>MAC/IMEI</code> si añades la consola manualmente). Se transmiten cifradas mediante HTTPS/TLS únicamente a los servidores de Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Las credenciales se utilizan localmente en el dispositivo para el funcionamiento de la app y sus widgets de pantalla de inicio, y nunca son accesibles por el desarrollador.</p>
     <h3>4. Almacenamiento local</h3>
@@ -257,7 +257,7 @@
     <p>To retrieve weather readings, WXStation Connect requires user-provided credentials for <strong>at least one</strong> of the two supported providers (you may configure one or both). Without at least one configured station, the app cannot retrieve weather data:</p>
     <ul>
       <li><strong>Weather Underground:</strong> requires your <strong>API Key</strong> and <strong>Station ID</strong>. On each request they are transmitted encrypted via HTTPS/TLS exclusively to Weather Underground's servers (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> requires your <strong>Application Key</strong> and <strong>API Key</strong> (plus the console <code>MAC/IMEI</code> when added manually). They are transmitted encrypted via HTTPS/TLS exclusively to Ecowitt's servers (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> requires your <strong>Application Key</strong> and <strong>API Key</strong> (plus the console <code>MAC/IMEI</code> when added manually). They are transmitted encrypted via HTTPS/TLS exclusively to Ecowitt's servers (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Credentials are used locally on the device for the app and its home-screen widgets and are never accessible by the developer.</p>
     <h3>4. Local storage</h3>
@@ -295,7 +295,7 @@
     <p>K načítání meteorologických údajů vyžaduje WXStation Connect vaše vlastní přihlašovací údaje <strong>alespoň jednoho</strong> ze dvou podporovaných poskytovatelů (můžete nastavit jednoho nebo oba). Bez alespoň jedné nastavené stanice aplikace nemůže data načítat:</p>
     <ul>
       <li><strong>Weather Underground:</strong> vyžaduje váš <strong>API Key</strong> a <strong>Station ID</strong>. Při každém požadavku jsou šifrovaně přes HTTPS/TLS odesílány pouze na servery Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> vyžaduje <strong>Application Key</strong> a <strong>API Key</strong> (při ručním přidání také adresu <code>MAC/IMEI</code>). Klíče jsou šifrovaně přes HTTPS/TLS odesílány pouze na servery Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> vyžaduje <strong>Application Key</strong> a <strong>API Key</strong> (při ručním přidání také adresu <code>MAC/IMEI</code>). Klíče jsou šifrovaně přes HTTPS/TLS odesílány pouze na servery Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Přihlašovací údaje se používají lokálně v zařízení pro fungování aplikace a widgetů na plochu a vývojář k nim nikdy nemá přístup.</p>
     <h3>4. Místní úložiště</h3>
@@ -333,7 +333,7 @@
     <p>For at hente vejrdata kræver WXStation Connect brugerangivne legitimationsoplysninger fra <strong>mindst én</strong> af de to understøttede udbydere (du kan konfigurere én eller begge). Uden mindst én station kan appen ikke hente vejrdata:</p>
     <ul>
       <li><strong>Weather Underground:</strong> kræver din <strong>API Key</strong> og dit <strong>Station ID</strong>. Ved hver forespørgsel sendes de krypteret via HTTPS/TLS udelukkende til Weather Undergrounds servere (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> kræver din <strong>Application Key</strong> og <strong>API Key</strong> (samt <code>MAC/IMEI</code> ved manuel tilføjelse). De sendes krypteret via HTTPS/TLS udelukkende til Ecowitts servere (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> kræver din <strong>Application Key</strong> og <strong>API Key</strong> (samt <code>MAC/IMEI</code> ved manuel tilføjelse). De sendes krypteret via HTTPS/TLS udelukkende til Ecowitts servere (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Oplysningerne bruges lokalt på enheden til appen og dens widgets og er aldrig tilgængelige for udvikleren.</p>
     <h3>4. Lokal lagring</h3>
@@ -371,7 +371,7 @@
     <p>Zum Abrufen von Wetterdaten benötigt WXStation Connect eigene Zugangsdaten für <strong>mindestens einen</strong> der beiden unterstützten Anbieter (Sie können einen oder beide einrichten). Ohne mindestens eine eingerichtete Station kann die App keine Wetterdaten abrufen:</p>
     <ul>
       <li><strong>Weather Underground:</strong> erfordert Ihren <strong>API Key</strong> und Ihre <strong>Station ID</strong>. Beide werden bei jeder Anfrage HTTPS/TLS-verschlüsselt ausschließlich an Server von Weather Underground (<code>api.weather.com</code>) gesendet.</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> erfordert Ihren <strong>Application Key</strong> und <strong>API Key</strong> (sowie bei manueller Einrichtung die <code>MAC/IMEI</code>). Sie werden HTTPS/TLS-verschlüsselt ausschließlich an Server von Ecowitt (<code>api.ecowitt.net</code>) gesendet.</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> erfordert Ihren <strong>Application Key</strong> und <strong>API Key</strong> (sowie bei manueller Einrichtung die <code>MAC/IMEI</code>). Sie werden HTTPS/TLS-verschlüsselt ausschließlich an Server von Ecowitt (<code>api.ecowitt.net</code>) gesendet.</li>
     </ul>
     <p>Alle Zugangsdaten werden lokal auf dem Gerät für App und Startbildschirm-Widgets genutzt und sind für den Entwickler niemals einsehbar.</p>
     <h3>4. Lokale Speicherung</h3>
@@ -409,7 +409,7 @@
     <p>Pour récupérer les relevés météo, WXStation Connect nécessite des identifiants fournis par l'utilisateur pour <strong>au moins l'un</strong> des deux fournisseurs pris en charge (vous pouvez configurer l'un ou les deux). Sans au moins une station configurée, l'application ne peut pas obtenir de données météo :</p>
     <ul>
       <li><strong>Weather Underground :</strong> nécessite votre <strong>API Key</strong> et votre <strong>Station ID</strong>. À chaque requête, ils sont transmis chiffrés via HTTPS/TLS uniquement aux serveurs de Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset) :</strong> nécessite votre <strong>Application Key</strong> et votre <strong>API Key</strong> (ainsi que l'adresse <code>MAC/IMEI</code> en ajout manuel). Elles sont transmises chiffrées via HTTPS/TLS uniquement aux serveurs d'Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset) :</strong> nécessite votre <strong>Application Key</strong> et votre <strong>API Key</strong> (ainsi que l'adresse <code>MAC/IMEI</code> en ajout manuel). Elles sont transmises chiffrées via HTTPS/TLS uniquement aux serveurs d'Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Les identifiants sont utilisés localement sur l'appareil pour l'application et ses widgets et ne sont jamais accessibles par le développeur.</p>
     <h3>4. Stockage local</h3>
@@ -447,7 +447,7 @@
     <p>Per recuperare i dati meteo, WXStation Connect richiede credenziali fornite dall'utente per <strong>almeno uno</strong> dei due provider supportati (è possibile configurarne uno o entrambi). Senza almeno una stazione configurata, l'app non può recuperare dati meteo:</p>
     <ul>
       <li><strong>Weather Underground:</strong> richiede la tua <strong>API Key</strong> e il tuo <strong>Station ID</strong>. A ogni richiesta vengono trasmessi cifrati via HTTPS/TLS esclusivamente ai server di Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> richiede la tua <strong>Application Key</strong> e <strong>API Key</strong> (oltre all'indirizzo <code>MAC/IMEI</code> se aggiunta manualmente). Vengono trasmesse cifrate via HTTPS/TLS esclusivamente ai server di Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> richiede la tua <strong>Application Key</strong> e <strong>API Key</strong> (oltre all'indirizzo <code>MAC/IMEI</code> se aggiunta manualmente). Vengono trasmesse cifrate via HTTPS/TLS esclusivamente ai server di Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Le credenziali sono usate localmente sul dispositivo per l'app e i widget e non sono mai accessibili allo sviluppatore.</p>
     <h3>4. Archiviazione locale</h3>
@@ -485,7 +485,7 @@
     <p>For å hente værdata krever WXStation Connect brukerangitte nøkler fra <strong>minst én</strong> av de to støttede leverandørene (du kan konfigurere én eller begge). Uten minst én konfigurert stasjon kan ikke appen hente værdata:</p>
     <ul>
       <li><strong>Weather Underground:</strong> krever din <strong>API Key</strong> og <strong>Station ID</strong>. Ved hver forespørsel sendes de kryptert via HTTPS/TLS utelukkende til Weather Undergrounds servere (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> krever din <strong>Application Key</strong> og <strong>API Key</strong> (samt <code>MAC/IMEI</code> ved manuell tilføying). De sendes kryptert via HTTPS/TLS utelukkende til Ecowitts servere (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> krever din <strong>Application Key</strong> og <strong>API Key</strong> (samt <code>MAC/IMEI</code> ved manuell tilføying). De sendes kryptert via HTTPS/TLS utelukkende til Ecowitts servere (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Nøklene brukes lokalt på enheten til appen og dens widgets og er aldri tilgjengelige for utvikleren.</p>
     <h3>4. Lokal lagring</h3>
@@ -523,7 +523,7 @@
     <p>Om weergegevens op te halen vereist WXStation Connect eigen inloggegevens voor <strong>ten minste één</strong> van de twee ondersteunde providers (u kunt er één of beide instellen). Zonder ten minste één ingesteld station kan de app geen weergegevens ophalen:</p>
     <ul>
       <li><strong>Weather Underground:</strong> vereist uw <strong>API Key</strong> en <strong>Station ID</strong>. Bij elk verzoek worden deze via HTTPS/TLS versleuteld uitsluitend naar de servers van Weather Underground verzonden (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> vereist uw <strong>Application Key</strong> en <strong>API Key</strong> (plus <code>MAC/IMEI</code> bij handmatig toevoegen). Deze worden via HTTPS/TLS versleuteld uitsluitend naar de servers van Ecowitt verzonden (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> vereist uw <strong>Application Key</strong> en <strong>API Key</strong> (plus <code>MAC/IMEI</code> bij handmatig toevoegen). Deze worden via HTTPS/TLS versleuteld uitsluitend naar de servers van Ecowitt verzonden (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Sleutels worden lokaal op het apparaat gebruikt voor de app en widgets en zijn nooit toegankelijk voor de ontwikkelaar.</p>
     <h3>4. Lokale opslag</h3>
@@ -561,7 +561,7 @@
     <p>Aby pobierać dane pogodowe, WXStation Connect wymaga własnych danych dostępowych dla <strong>co najmniej jednego</strong> z dwóch obsługiwanych dostawców (możesz skonfigurować jednego lub obu). Bez co najmniej jednej stacji aplikacja nie może pobierać danych:</p>
     <ul>
       <li><strong>Weather Underground:</strong> wymaga Twojego <strong>API Key</strong> oraz <strong>Station ID</strong>. Przy każdym żądaniu są przesyłane w sposób szyfrowany przez HTTPS/TLS wyłącznie na serwery Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> wymaga <strong>Application Key</strong> i <strong>API Key</strong> (oraz adresu <code>MAC/IMEI</code> przy dodawaniu ręcznym). Klucze są przesyłane szyfrowanym połączeniem HTTPS/TLS wyłącznie na serwery Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> wymaga <strong>Application Key</strong> i <strong>API Key</strong> (oraz adresu <code>MAC/IMEI</code> przy dodawaniu ręcznym). Klucze są przesyłane szyfrowanym połączeniem HTTPS/TLS wyłącznie na serwery Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Dane uwierzytelniające są używane lokalnie na urządzeniu przez aplikację i widżety i nigdy nie są dostępne dla dewelopera.</p>
     <h3>4. Lokalne przechowywanie</h3>
@@ -599,7 +599,7 @@
     <p>Para obter dados meteorológicos, a WXStation Connect requer credenciais fornecidas pelo utilizador para <strong>pelo menos um</strong> dos dois fornecedores suportados (pode configurar um ou ambos). Sem pelo menos uma estação configurada, a app não consegue obter dados meteorológicos:</p>
     <ul>
       <li><strong>Weather Underground:</strong> requer a sua <strong>API Key</strong> e o seu <strong>Station ID</strong>. Em cada pedido são transmitidos cifrados por HTTPS/TLS exclusivamente para os servidores da Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> requer a sua <strong>Application Key</strong> e <strong>API Key</strong> (mais o <code>MAC/IMEI</code> em adição manual). São transmitidas cifradas por HTTPS/TLS exclusivamente para os servidores da Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> requer a sua <strong>Application Key</strong> e <strong>API Key</strong> (mais o <code>MAC/IMEI</code> em adição manual). São transmitidas cifradas por HTTPS/TLS exclusivamente para os servidores da Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>As credenciais são utilizadas localmente no dispositivo para a app e os seus widgets e nunca são acessíveis ao programador.</p>
     <h3>4. Armazenamento local</h3>
@@ -637,7 +637,7 @@
     <p>För att hämta väderdata kräver WXStation Connect användarens egna uppgifter för <strong>minst en</strong> av de två leverantörerna som stöds (du kan konfigurera en eller båda). Utan minst en station kan appen inte hämta väderdata:</p>
     <ul>
       <li><strong>Weather Underground:</strong> kräver din <strong>API Key</strong> och ditt <strong>Station ID</strong>. Vid varje förfrågan skickas de krypterade via HTTPS/TLS enbart till Weather Undergrounds servrar (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> kräver din <strong>Application Key</strong> och <strong>API Key</strong> (samt <code>MAC/IMEI</code> vid manuell inläggning). De skickas krypterade via HTTPS/TLS enbart till Ecowitts servrar (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> kräver din <strong>Application Key</strong> och <strong>API Key</strong> (samt <code>MAC/IMEI</code> vid manuell inläggning). De skickas krypterade via HTTPS/TLS enbart till Ecowitts servrar (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Nycklarna används lokalt på enheten för appen och dess widgetar och är aldrig tillgängliga för utvecklaren.</p>
     <h3>4. Lokal lagring</h3>
@@ -675,7 +675,7 @@
     <p>WXStation Connect'in hava durumu verilerini alabilmesi için desteklenen iki sağlayıcıdan <strong>en az birine</strong> ait kullanıcı kimlik bilgileri gerekir (birini veya her ikisini yapılandırabilirsiniz). En az bir istasyon yapılandırılmadan uygulama veri alamaz:</p>
     <ul>
       <li><strong>Weather Underground:</strong> <strong>API Key</strong> ve <strong>Station ID</strong> bilgilerinizi gerektirir. Her istekte HTTPS/TLS ile şifrelenerek yalnızca Weather Underground sunucularına (<code>api.weather.com</code>) gönderilir.</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> <strong>Application Key</strong> ve <strong>API Key</strong> değerlerinizi (manuel eklemede <code>MAC/IMEI</code> ile birlikte) gerektirir. HTTPS/TLS ile şifrelenerek yalnızca Ecowitt sunucularına (<code>api.ecowitt.net</code>) gönderilir.</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> <strong>Application Key</strong> ve <strong>API Key</strong> değerlerinizi (manuel eklemede <code>MAC/IMEI</code> ile birlikte) gerektirir. HTTPS/TLS ile şifrelenerek yalnızca Ecowitt sunucularına (<code>api.ecowitt.net</code>) gönderilir.</li>
     </ul>
     <p>Kimlik bilgileri uygulama ve widget'ların çalışması için cihazınızda yerel olarak kullanılır ve geliştirici tarafından asla erişilemez.</p>
     <h3>4. Yerel depolama</h3>
@@ -713,7 +713,7 @@
     <p>Az időjárási adatok lekéréséhez a WXStation Connect a két támogatott szolgáltató közül <strong>legalább az egyikhez</strong> megadott felhasználói hitelesítő adatokat igényel (egy vagy mindkettő beállítható). Legalább egy állomás nélkül az alkalmazás nem tud adatokat lekérni:</p>
     <ul>
       <li><strong>Weather Underground:</strong> megköveteli az <strong>API Key</strong> és a <strong>Station ID</strong> megadását. Minden kérésnél HTTPS/TLS titkosítással kizárólag a Weather Underground szervereire kerülnek elküldésre (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> megköveteli az <strong>Application Key</strong> és az <strong>API Key</strong> kulcsokat (kézi felvételnél a <code>MAC/IMEI</code> címmel együtt). HTTPS/TLS titkosítással kizárólag az Ecowitt szervereire kerülnek elküldésre (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> megköveteli az <strong>Application Key</strong> és az <strong>API Key</strong> kulcsokat (kézi felvételnél a <code>MAC/IMEI</code> címmel együtt). HTTPS/TLS titkosítással kizárólag az Ecowitt szervereire kerülnek elküldésre (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>A kulcsokat az alkalmazás és a widgetek helyben használják az eszközön; a fejlesztő soha nem férhet hozzájuk.</p>
     <h3>4. Helyi tárhely</h3>
@@ -751,7 +751,7 @@
     <p>Pentru a prelua date meteorologice, WXStation Connect necesită date de autentificare furnizate de utilizator pentru <strong>cel puțin unul</strong> dintre cei doi furnizori acceptați (puteți configura unul sau ambii). Fără cel puțin o stație configurată, aplicația nu poate prelua date:</p>
     <ul>
       <li><strong>Weather Underground:</strong> necesită <strong>API Key</strong> și <strong>Station ID</strong>. La fiecare solicitare sunt transmise criptat prin HTTPS/TLS exclusiv către serverele Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> necesită <strong>Application Key</strong> și <strong>API Key</strong> (plus <code>MAC/IMEI</code> la adăugarea manuală). Sunt transmise criptat prin HTTPS/TLS exclusiv către serverele Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> necesită <strong>Application Key</strong> și <strong>API Key</strong> (plus <code>MAC/IMEI</code> la adăugarea manuală). Sunt transmise criptat prin HTTPS/TLS exclusiv către serverele Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Datele de acces sunt utilizate local pe dispozitiv pentru aplicație și widgeturi și nu sunt niciodată accesibile dezvoltatorului.</p>
     <h3>4. Stocare locală</h3>
@@ -789,7 +789,7 @@
     <p>Za preuzimanje vremenskih podataka WXStation Connect zahteva vaše podatke za pristup za <strong>najmanje jednog</strong> od dva podržana provajdera (možete podesiti jednog ili oba). Bez bar jedne podešene stanice aplikacija ne može da preuzima podatke:</p>
     <ul>
       <li><strong>Weather Underground:</strong> zahteva vaš <strong>API Key</strong> i <strong>Station ID</strong>. Pri svakom zahtevu šalju se šifrovano putem HTTPS/TLS isključivo na servere Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> zahteva <strong>Application Key</strong> i <strong>API Key</strong> (uz <code>MAC/IMEI</code> pri ručnom dodavanju). Šalju se šifrovano putem HTTPS/TLS isključivo na servere Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> zahteva <strong>Application Key</strong> i <strong>API Key</strong> (uz <code>MAC/IMEI</code> pri ručnom dodavanju). Šalju se šifrovano putem HTTPS/TLS isključivo na servere Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Podaci za pristup koriste se lokalno na uređaju za aplikaciju i vidžete i programer im nikada nema pristup.</p>
     <h3>4. Lokalno skladištenje</h3>
@@ -827,7 +827,7 @@
     <p>За да извлича метеорологични данни, WXStation Connect изисква потребителски данни за достъп за <strong>поне един</strong> от двата поддържани доставчика (можете да конфигурирате един или и двата). Без поне една станция приложението не може да получава данни:</p>
     <ul>
       <li><strong>Weather Underground:</strong> изисква вашите <strong>API Key</strong> и <strong>Station ID</strong>. При всяка заявка се предават криптирани чрез HTTPS/TLS единствено до сървърите на Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> изисква вашите <strong>Application Key</strong> и <strong>API Key</strong> (плюс <code>MAC/IMEI</code> при ръчно добавяне). Предават се криптирани чрез HTTPS/TLS единствено до сървърите на Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> изисква вашите <strong>Application Key</strong> и <strong>API Key</strong> (плюс <code>MAC/IMEI</code> при ръчно добавяне). Предават се криптирани чрез HTTPS/TLS единствено до сървърите на Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Данните се използват локално на устройството за приложението и уиджетите и никога не са достъпни за разработчика.</p>
     <h3>4. Локално съхранение</h3>
@@ -865,7 +865,7 @@
     <p>Za pridobivanje vremenskih podatkov WXStation Connect potrebuje vaše poverilnice za <strong>vsaj enega</strong> od dveh podprtih ponudnikov (nastavite lahko enega ali oba). Brez vsaj ene nastavljene postaje aplikacija ne more pridobivati podatkov:</p>
     <ul>
       <li><strong>Weather Underground:</strong> zahteva vaš <strong>API Key</strong> in <strong>Station ID</strong>. Ob vsaki zahtevi se prek šifrirane povezave HTTPS/TLS pošljeta izključno strežnikom Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> zahteva vaš <strong>Application Key</strong> in <strong>API Key</strong> (ob ročnem dodajanju še <code>MAC/IMEI</code>). Prek šifrirane povezave HTTPS/TLS se pošljeta izključno strežnikom Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> zahteva vaš <strong>Application Key</strong> in <strong>API Key</strong> (ob ročnem dodajanju še <code>MAC/IMEI</code>). Prek šifrirane povezave HTTPS/TLS se pošljeta izključno strežnikom Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Poverilnice se uporabljajo lokalno v napravi za aplikacijo in pripomočke ter razvijalcu niso nikoli dostopne.</p>
     <h3>4. Lokalno shranjevanje</h3>
@@ -903,7 +903,7 @@
     <p>Για τη λήψη μετεωρολογικών δεδομένων, το WXStation Connect απαιτεί διαπιστευτήρια χρήστη για <strong>τουλάχιστον έναν</strong> από τους δύο υποστηριζόμενους παρόχους (μπορείτε να ρυθμίσετε έναν ή και τους δύο). Χωρίς τουλάχιστον έναν σταθμό δεν είναι δυνατή η λήψη δεδομένων:</p>
     <ul>
       <li><strong>Weather Underground:</strong> απαιτεί το <strong>API Key</strong> και το <strong>Station ID</strong> σας. Σε κάθε αίτημα αποστέλλονται κρυπτογραφημένα μέσω HTTPS/TLS αποκλειστικά στους διακομιστές του Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> απαιτεί το <strong>Application Key</strong> και το <strong>API Key</strong> (συν το <code>MAC/IMEI</code> σε χειροκίνητη προσθήκη). Αποστέλλονται κρυπτογραφημένα μέσω HTTPS/TLS αποκλειστικά στους διακομιστές της Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> απαιτεί το <strong>Application Key</strong> και το <strong>API Key</strong> (συν το <code>MAC/IMEI</code> σε χειροκίνητη προσθήκη). Αποστέλλονται κρυπτογραφημένα μέσω HTTPS/TLS αποκλειστικά στους διακομιστές της Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Τα διαπιστευτήρια χρησιμοποιούνται τοπικά στη συσκευή για την εφαρμογή και τα widget και δεν είναι ποτέ προσβάσιμα από τον προγραμματιστή.</p>
     <h3>4. Τοπική αποθήκευση</h3>
@@ -941,7 +941,7 @@
     <p>Säätietojen hakemiseksi WXStation Connect vaatii käyttäjän omat tunnukset <strong>vähintään toiseen</strong> tuetuista palveluista (voit määrittää yhden tai molemmat). Ilman vähintään yhtä asemaa sovellus ei voi hakea säätietoja:</p>
     <ul>
       <li><strong>Weather Underground:</strong> vaatii <strong>API Key</strong>- ja <strong>Station ID</strong> -tunnuksesi. Jokaisessa pyynnössä ne lähetetään HTTPS/TLS-salattuina yksinomaan Weather Undergroundin palvelimille (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> vaatii <strong>Application Key</strong>- ja <strong>API Key</strong> -avaimesi (manuaalisessa lisäyksessä myös <code>MAC/IMEI</code>). Ne lähetetään HTTPS/TLS-salattuina yksinomaan Ecowittin palvelimille (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> vaatii <strong>Application Key</strong>- ja <strong>API Key</strong> -avaimesi (manuaalisessa lisäyksessä myös <code>MAC/IMEI</code>). Ne lähetetään HTTPS/TLS-salattuina yksinomaan Ecowittin palvelimille (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Tunnuksia käytetään paikallisesti laitteella sovelluksessa ja widgeteissä, eikä kehittäjä koskaan pääse niihin käsiksi.</p>
     <h3>4. Paikallinen tallennus</h3>
@@ -979,7 +979,7 @@
     <p>Na načítanie údajov o počasí vyžaduje WXStation Connect vaše prihlasovacie údaje pre <strong>aspoň jedného</strong> z dvoch podporovaných poskytovateľov (môžete nastaviť jedného alebo oboch). Bez aspoň jednej nastavenej stanice aplikácia nemôže načítavať údaje:</p>
     <ul>
       <li><strong>Weather Underground:</strong> vyžaduje váš <strong>API Key</strong> a <strong>Station ID</strong>. Pri každej požiadavke sú šifrovane cez HTTPS/TLS odosielané výlučne na servery Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> vyžaduje <strong>Application Key</strong> a <strong>API Key</strong> (pri manuálnom pridaní aj <code>MAC/IMEI</code>). Odosielajú sa šifrovane cez HTTPS/TLS výlučne na servery Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> vyžaduje <strong>Application Key</strong> a <strong>API Key</strong> (pri manuálnom pridaní aj <code>MAC/IMEI</code>). Odosielajú sa šifrovane cez HTTPS/TLS výlučne na servery Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Údaje sa používajú lokálne v zariadení pre aplikáciu a widgety a vývojár k nim nikdy nemá prístup.</p>
     <h3>4. Lokálne ukladanie</h3>
@@ -1017,7 +1017,7 @@
     <p>Za dohvaćanje vremenskih podataka WXStation Connect zahtijeva vaše pristupne podatke za <strong>barem jednog</strong> od dva podržana pružatelja (možete postaviti jednog ili oba). Bez barem jedne postavljene postaje aplikacija ne može dohvaćati podatke:</p>
     <ul>
       <li><strong>Weather Underground:</strong> zahtijeva vaš <strong>API Key</strong> i <strong>Station ID</strong>. Pri svakom zahtjevu šalju se šifrirano putem HTTPS/TLS isključivo na poslužitelje Weather Underground (<code>api.weather.com</code>).</li>
-      <li><strong>Ecowitt (Froggit, Sainlogic, Fine Offset):</strong> zahtijeva vaš <strong>Application Key</strong> i <strong>API Key</strong> (uz <code>MAC/IMEI</code> kod ručnog dodavanja). Šalju se šifrirano putem HTTPS/TLS isključivo na poslužitelje Ecowitt (<code>api.ecowitt.net</code>).</li>
+      <li><strong>Ecowitt (Ecowitt, Froggit, Sainlogic, Fine Offset):</strong> zahtijeva vaš <strong>Application Key</strong> i <strong>API Key</strong> (uz <code>MAC/IMEI</code> kod ručnog dodavanja). Šalju se šifrirano putem HTTPS/TLS isključivo na poslužitelje Ecowitt (<code>api.ecowitt.net</code>).</li>
     </ul>
     <p>Pristupni podaci koriste se lokalno na uređaju za aplikaciju i widgete te programeru nikada nisu dostupni.</p>
     <h3>4. Lokalna pohrana</h3>
